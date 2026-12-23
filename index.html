@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>바른움직임 방문재활운동센터 | 집에서 이어가는 1:1 방문 운동</title>
+  <meta name="description" content="바른움직임방문재활운동센터는 용인 수지구·동탄1·2신도시·서울 강남으로 찾아가는 1:1 방문 운동 서비스입니다. 첫 평가 30분 무료로 집에서 운동 가능한지, 현재 움직임을 확인해 드립니다.">
+  <meta name="theme-color" content="#3E5C46">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="바른움직임 방문재활운동센터">
+  <meta property="og:description" content="집에서 이어가는 1:1 방문 운동. 첫 평가 30분 무료, 지금 신청해 보세요.">
+  <meta property="og:image" content="./assets/hero-visit.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #3E5C46;
+      --forest-deep: #2D4635;
+      --sage: #5B7A62;
+      --sage-soft: #DCE7DC;
+      --sage-pale: #EDF3EC;
+      --ivory: #FAF8F3;
+      --cream: #F3EFE6;
+      --white: #FFFFFF;
+      --charcoal: #1F2923;
+      --muted: #5D685F;
+      --line: #E2DCCF;
+      --line-dark: rgba(250, 248, 243, 0.2);
+      --shadow-sm: 0 8px 24px rgba(31, 41, 35, 0.06);
+      --shadow-md: 0 18px 50px rgba(31, 41, 35, 0.11);
+      --radius-sm: 14px;
+      --radius-md: 22px;
+      --radius-lg: 30px;
+      --container: 1160px;
+      --header-h: 76px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 18px);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      color: var(--charcoal);
+      background: var(--ivory);
+      font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 18px;
+      line-height: 1.72;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, summary { font: inherit; }
+    address { font-style: normal; }
+
+    .skip-link {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 9999;
+      padding: 12px 18px;
+      border-radius: 10px;
+      color: var(--white);
+      background: var(--forest);
+      transform: translateY(-150%);
+      transition: transform .2s ease;
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .container {
+      width: min(100% - 48px, var(--container));
+      margin-inline: auto;
+    }
+
+    .section { padding: 110px 0; }
+    .section-head { max-width: 700px; margin-bottom: 52px; }
+    .section-head.center { margin-inline: auto; text-align: center; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--forest);
+      font-size: 0.83rem;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      width: 26px;
+      height: 2px;
+      content: "";
+      background: currentColor;
+      border-radius: 99px;
+    }
+    .section-head.center .eyebrow::after {
+      width: 26px;
+      height: 2px;
+      content: "";
+      background: currentColor;
+      border-radius: 99px;
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+    h2 {
+      margin-bottom: 20px;
+      font-family: "Gowun Batang", "Noto Serif KR", serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.3;
+      letter-spacing: -0.04em;
+      color: var(--charcoal);
+    }
+    .section-lead {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.8;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 13px 22px;
+      border: 1.5px solid transparent;
+      border-radius: 14px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.025em;
+      text-align: center;
+      cursor: pointer;
+      transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .btn svg { flex: 0 0 auto; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:focus-visible,
+    .nav-link:focus-visible,
+    .channel-card:focus-visible,
+    .faq-item summary:focus-visible,
+    .mobile-cta a:focus-visible {
+      outline: 3px solid #9EB8A1;
+      outline-offset: 3px;
+    }
+    .btn-primary {
+      color: var(--white);
+      background: var(--forest);
+      box-shadow: 0 10px 24px rgba(62, 92, 70, .2);
+    }
+    .btn-primary:hover { background: var(--forest-deep); }
+    .btn-outline {
+      color: var(--forest);
+      background: rgba(255, 255, 255, .62);
+      border-color: rgba(62, 92, 70, .34);
+    }
+    .btn-outline:hover {
+      background: var(--white);
+      border-color: var(--forest);
+    }
+    .btn-lg { min-height: 58px; padding: 16px 26px; font-size: 1.02rem; }
+    .btn-small { min-height: 46px; padding: 10px 18px; border-radius: 12px; font-size: 0.94rem; }
+
+    /* ── Header ───────────────────────────────── */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--header-h);
+      background: rgba(250, 248, 243, .9);
+      border-bottom: 1px solid rgba(226, 220, 207, .82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: box-shadow .25s ease, background-color .25s ease;
+    }
+    .site-header.scrolled { box-shadow: 0 8px 30px rgba(31, 41, 35, .07); }
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      height: 100%;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      flex: 0 0 auto;
+      line-height: 1.2;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      color: var(--ivory);
+      background: var(--forest);
+      border-radius: 13px;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.14);
+    }
+    .brand-mark svg { width: 27px; height: 27px; }
+    .brand-text { display: flex; flex-direction: column; gap: 2px; }
+    .brand-text strong { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.04em; }
+    .brand-text span { color: var(--muted); font-size: 0.71rem; font-weight: 600; letter-spacing: -0.01em; }
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .nav-link {
+      position: relative;
+      padding: 8px 0;
+      color: #3C463F;
+      font-size: 0.95rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .nav-link::after {
+      position: absolute;
+      right: 0;
+      bottom: 3px;
+      left: 0;
+      height: 2px;
+      content: "";
+      background: var(--forest);
+      border-radius: 999px;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform .22s ease;
+    }
+    .nav-link:hover::after { transform: scaleX(1); transform-origin: left; }
+    .nav-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--forest);
+      font-size: 0.92rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .nav-phone svg { width: 18px; height: 18px; }
+
+    /* ── Hero ─────────────────────────────────── */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 78px 0 94px;
+      background:
+        radial-gradient(circle at 8% 12%, rgba(220, 231, 220, .72), transparent 28%),
+        linear-gradient(180deg, var(--ivory) 0%, #F7F4ED 100%);
+    }
+    .hero::after {
+      position: absolute;
+      top: 54px;
+      right: -120px;
+      width: 360px;
+      height: 360px;
+      content: "";
+      border: 1px solid rgba(91, 122, 98, .16);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(400px, .96fr);
+      gap: 58px;
+      align-items: center;
+    }
+    .hero .eyebrow { margin-bottom: 22px; }
+    .hero h1 {
+      margin-bottom: 25px;
+      font-family: "Gowun Batang", "Noto Serif KR", serif;
+      font-size: clamp(2.4rem, 4.35vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.055em;
+    }
+    .hero h1 .h1-first { white-space: nowrap; }
+    .hero h1 em {
+      position: relative;
+      display: inline-block;
+      color: var(--forest);
+      font-style: normal;
+      z-index: 0;
+    }
+    .hero h1 em::after {
+      position: absolute;
+      right: -4px;
+      bottom: 4px;
+      left: -4px;
+      height: 16px;
+      content: "";
+      background: rgba(143, 173, 146, .26);
+      border-radius: 4px;
+      transform: rotate(-1deg);
+      z-index: -1;
+    }
+    .hero-lead {
+      max-width: 585px;
+      margin-bottom: 27px;
+      color: #47534B;
+      font-size: 1.13rem;
+      line-height: 1.85;
+    }
+    .hero-badge {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      width: fit-content;
+      max-width: 100%;
+      margin-bottom: 31px;
+      padding: 12px 17px 12px 12px;
+      background: rgba(255, 255, 255, .78);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-badge strong {
+      flex: 0 0 auto;
+      padding: 8px 13px;
+      color: var(--white);
+      background: var(--forest);
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+    .hero-badge span { color: #4B564E; font-size: 0.92rem; line-height: 1.5; }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .hero-actions .btn { flex: 1 1 auto; }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: #536058;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .hero-points li { display: inline-flex; align-items: center; gap: 7px; }
+    .hero-points svg { width: 17px; height: 17px; color: var(--sage); }
+
+    .hero-visual { position: relative; }
+    .hero-photo {
+      position: relative;
+      height: 630px;
+      margin: 0;
+      overflow: hidden;
+      border-radius: 32px;
+      background: #D8D0C4;
+      box-shadow: 0 28px 68px rgba(31, 41, 35, .16);
+    }
+    .hero-photo::after {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background: linear-gradient(180deg, rgba(20, 31, 24, .02) 45%, rgba(20, 31, 24, .25) 100%);
+      pointer-events: none;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 42%;
+    }
+    .hero-float-card {
+      position: absolute;
+      bottom: 27px;
+      left: -36px;
+      z-index: 2;
+      width: 318px;
+      padding: 23px 24px 22px;
+      background: rgba(255, 255, 255, .96);
+      border: 1px solid rgba(226, 220, 207, .86);
+      border-radius: 20px;
+      box-shadow: 0 18px 46px rgba(19, 31, 23, .18);
+      backdrop-filter: blur(8px);
+    }
+    .float-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 14px;
+      color: var(--forest);
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+    .float-title span {
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      color: var(--white);
+      background: var(--forest);
+      border-radius: 50%;
+    }
+    .float-title svg { width: 16px; height: 16px; }
+    .hero-float-card ol {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: visit;
+      color: #344038;
+      font-size: 0.93rem;
+      font-weight: 600;
+    }
+    .hero-float-card li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.5;
+      counter-increment: visit;
+    }
+    .hero-float-card li::before {
+      display: grid;
+      place-items: center;
+      flex: 0 0 22px;
+      height: 22px;
+      margin-top: 1px;
+      content: counter(visit);
+      color: var(--forest);
+      background: var(--sage-pale);
+      border-radius: 50%;
+      font-size: 0.71rem;
+      font-weight: 800;
+    }
+
+    /* ── Quick strip ──────────────────────────── */
+    .quick-strip {
+      position: relative;
+      z-index: 2;
+      background: var(--white);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .quick-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 96px;
+      padding: 20px 28px;
+    }
+    .quick-item + .quick-item { border-left: 1px solid var(--line); }
+    .quick-icon {
+      display: grid;
+      place-items: center;
+      flex: 0 0 46px;
+      width: 46px;
+      height: 46px;
+      color: var(--forest);
+      background: var(--sage-pale);
+      border-radius: 14px;
+    }
+    .quick-icon svg { width: 23px; height: 23px; }
+    .quick-item > div strong { display: block; font-size: 0.98rem; font-weight: 800; line-height: 1.4; }
+    .quick-item > div span { display: block; margin-top: 2px; color: var(--muted); font-size: 0.92rem; line-height: 1.45; }
+
+    /* ── Audience cards ──────────────────────── */
+    .audience { background: var(--ivory); }
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .audience-card {
+      position: relative;
+      min-height: 310px;
+      padding: 30px 26px 28px;
+      overflow: hidden;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      box-shadow: 0 5px 18px rgba(31, 41, 35, .035);
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .audience-card:hover {
+      border-color: rgba(91, 122, 98, .45);
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-5px);
+    }
+    .audience-card::after {
+      position: absolute;
+      right: -28px;
+      bottom: -32px;
+      width: 110px;
+      height: 110px;
+      content: "";
+      border: 1px solid rgba(91, 122, 98, .16);
+      border-radius: 50%;
+    }
+    .audience-num {
+      position: absolute;
+      top: 25px;
+      right: 24px;
+      color: #AAB7AB;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+    }
+    .audience-icon {
+      display: grid;
+      place-items: center;
+      width: 56px;
+      height: 56px;
+      margin-bottom: 25px;
+      color: var(--forest);
+      background: var(--sage-pale);
+      border-radius: 17px;
+    }
+    .audience-icon svg { width: 29px; height: 29px; }
+    .audience-card h3 {
+      margin-bottom: 11px;
+      font-size: 1.17rem;
+      font-weight: 800;
+      line-height: 1.4;
+      letter-spacing: -0.04em;
+    }
+    .audience-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.72;
+    }
+
+    /* ── Process ─────────────────────────────── */
+    .process {
+      position: relative;
+      background: var(--cream);
+    }
+    .process-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .process-grid::before {
+      position: absolute;
+      top: 38px;
+      right: 11.5%;
+      left: 11.5%;
+      height: 1px;
+      content: "";
+      background: rgba(62, 92, 70, .24);
+    }
+    .process-step {
+      position: relative;
+      z-index: 1;
+      padding: 0 8px;
+    }
+    .step-number {
+      display: grid;
+      place-items: center;
+      width: 76px;
+      height: 76px;
+      margin-bottom: 24px;
+      color: var(--white);
+      background: var(--forest);
+      border: 7px solid var(--cream);
+      border-radius: 50%;
+      font-family: "Gowun Batang", serif;
+      font-size: 1.22rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+      box-shadow: 0 0 0 1px rgba(62, 92, 70, .18);
+    }
+    .process-step h3 {
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+      font-weight: 800;
+      line-height: 1.45;
+      letter-spacing: -0.04em;
+    }
+    .process-step p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.72;
+    }
+
+    /* ── Guide / info ────────────────────────── */
+    .guide {
+      position: relative;
+      overflow: hidden;
+      color: var(--ivory);
+      background: var(--forest-deep);
+    }
+    .guide::before {
+      position: absolute;
+      top: -180px;
+      right: -140px;
+      width: 520px;
+      height: 520px;
+      content: "";
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 50%;
+    }
+    .guide .container { position: relative; z-index: 1; }
+    .guide .section-head { margin-bottom: 44px; }
+    .guide .eyebrow { color: #BFD1BF; }
+    .guide h2 { color: var(--ivory); }
+    .guide .section-lead { color: rgba(250, 248, 243, .72); }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.14fr) minmax(320px, .86fr);
+      gap: 44px;
+      align-items: stretch;
+    }
+    .guide-cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .guide-card {
+      padding: 25px 24px 24px;
+      background: rgba(255, 255, 255, .075);
+      border: 1px solid var(--line-dark);
+      border-radius: 19px;
+    }
+    .guide-card-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .guide-card-icon {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      color: #DCE8DC;
+      background: rgba(255,255,255,.1);
+      border-radius: 11px;
+    }
+    .guide-card-icon svg { width: 20px; height: 20px; }
+    .guide-card h3 {
+      margin: 0;
+      color: rgba(250, 248, 243, .72);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .guide-card strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--white);
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: -0.03em;
+    }
+    .guide-card p {
+      margin: 0;
+      color: rgba(250, 248, 243, .7);
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+    .guide-photo {
+      position: relative;
+      height: 420px;
+      margin: 0;
+      overflow: hidden;
+      border-radius: 24px;
+      background: #C9B9A6;
+    }
+    .guide-photo::after {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background: linear-gradient(180deg, transparent 54%, rgba(20, 32, 24, .72) 100%);
+    }
+    .guide-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 58%;
+    }
+    .guide-photo figcaption {
+      position: absolute;
+      right: 24px;
+      bottom: 22px;
+      left: 24px;
+      z-index: 1;
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    /* ── FAQ ─────────────────────────────────── */
+    .faq { background: var(--ivory); }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+      gap: 68px;
+      align-items: start;
+    }
+    .faq-aside { position: sticky; top: calc(var(--header-h) + 34px); }
+    .faq-aside .section-head { margin-bottom: 28px; }
+    .faq-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      padding: 14px 18px 14px 14px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .faq-call:hover { transform: translateY(-2px); border-color: rgba(62, 92, 70, .4); }
+    .faq-call-icon {
+      display: grid;
+      place-items: center;
+      width: 43px;
+      height: 43px;
+      color: var(--white);
+      background: var(--forest);
+      border-radius: 12px;
+    }
+    .faq-call-icon svg { width: 21px; height: 21px; }
+    .faq-call > div span { display: block; color: var(--muted); font-size: 0.79rem; line-height: 1.3; }
+    .faq-call > div strong { display: block; margin-top: 2px; color: var(--charcoal); font-size: 1.04rem; font-weight: 800; line-height: 1.3; }
+
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      box-shadow: 0 4px 14px rgba(31, 41, 35, .025);
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .faq-item[open] {
+      border-color: rgba(91, 122, 98, .5);
+      box-shadow: 0 10px 28px rgba(31, 41, 35, .065);
+    }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 72px;
+      padding: 18px 22px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 1.03rem;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: -0.03em;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      display: grid;
+      place-items: center;
+      flex: 0 0 30px;
+      height: 30px;
+      content: "+";
+      color: var(--forest);
+      background: var(--sage-pale);
+      border-radius: 50%;
+      font-size: 1.34rem;
+      font-weight: 500;
+      line-height: 1;
+      transition: transform .22s ease, background-color .22s ease;
+    }
+    .faq-item[open] summary::after {
+      content: "−";
+      background: var(--sage-soft);
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      padding: 0 22px 22px;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+    .faq-answer strong { color: var(--forest); font-weight: 700; }
+
+    /* ── Channels ────────────────────────────── */
+    .section.channels { padding-top: 20px; padding-bottom: 64px; }
+    .channel-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .channel-card {
+      display: flex;
+      align-items: center;
+      gap: 17px;
+      min-width: 0;
+      padding: 24px 22px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 19px;
+      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+    }
+    .channel-card:hover {
+      border-color: rgba(62, 92, 70, .42);
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-4px);
+    }
+    .channel-icon {
+      display: grid;
+      place-items: center;
+      flex: 0 0 52px;
+      height: 52px;
+      color: var(--forest);
+      background: var(--sage-pale);
+      border-radius: 16px;
+    }
+    .channel-icon svg { width: 26px; height: 26px; }
+    .channel-info { flex: 1 1 auto; min-width: 0; }
+    .channel-info strong { display: block; font-size: 1rem; font-weight: 800; line-height: 1.4; }
+    .channel-info span { display: block; max-width: 100%; overflow: hidden; color: var(--muted); font-size: 0.92rem; line-height: 1.45; text-overflow: ellipsis; white-space: nowrap; }
+    .channel-arrow { flex: 0 0 auto; color: #78837B; }
+    .channel-arrow svg { width: 19px; height: 19px; }
+
+    .closing {
+      margin-top: 78px;
+      padding: 42px 48px;
+      background: var(--sage-pale);
+      border: 1px solid #D4E1D4;
+      border-radius: 26px;
+    }
+    .closing-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .closing h2 {
+      margin-bottom: 7px;
+      font-size: clamp(1.55rem, 3vw, 2.16rem);
+    }
+    .closing p { margin-bottom: 0; color: #566258; font-size: 0.98rem; }
+    .closing-actions { display: flex; flex-wrap: wrap; gap: 10px; flex: 0 0 auto; }
+
+    /* ── Footer ──────────────────────────────── */
+    .site-footer {
+      margin-top: 0;
+      color: rgba(250, 248, 243, .76);
+      background: #1D2A21;
+    }
+    .footer-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+      gap: 58px;
+      padding: 56px 0 42px;
+    }
+    .footer-brand .brand-mark { background: #4C6A53; }
+    .footer-brand .brand-text strong { color: var(--white); }
+    .footer-brand .brand-text span { color: rgba(250, 248, 243, .56); }
+    .footer-desc {
+      max-width: 360px;
+      margin: 19px 0 0;
+      color: rgba(250, 248, 243, .62);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+    .footer-info {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px 34px;
+    }
+    .footer-info-group h3 {
+      margin-bottom: 8px;
+      color: var(--white);
+      font-size: 0.84rem;
+      font-weight: 800;
+      letter-spacing: .02em;
+    }
+    .footer-info-group p,
+    .footer-info-group li {
+      margin: 0;
+      color: rgba(250, 248, 243, .68);
+      font-size: 0.92rem;
+      line-height: 1.72;
+    }
+    .footer-info-group ul { margin: 0; padding: 0; list-style: none; }
+    .footer-info-group a { color: rgba(250, 248, 243, .85); text-decoration: underline; text-underline-offset: 3px; }
+    .footer-info-group a:hover { color: var(--white); }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 23px 0 28px;
+      border-top: 1px solid rgba(250, 248, 243, .12);
+      color: rgba(250, 248, 243, .48);
+      font-size: 0.8rem;
+      line-height: 1.65;
+    }
+    .footer-note { max-width: 720px; }
+
+    /* ── Mobile fixed CTA ────────────────────── */
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 200;
+      gap: 8px;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(250, 248, 243, .96);
+      border-top: 1px solid var(--line);
+      box-shadow: 0 -8px 28px rgba(31, 41, 35, .1);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .mobile-cta a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 50px;
+      border-radius: 13px;
+      font-size: 0.94rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+    .mobile-cta .cta-call {
+      flex: 0 0 34%;
+      color: var(--forest);
+      background: var(--white);
+      border: 1.5px solid rgba(62, 92, 70, .36);
+    }
+    .mobile-cta .cta-apply {
+      flex: 1 1 auto;
+      color: var(--white);
+      background: var(--forest);
+    }
+    .mobile-cta svg { width: 18px; height: 18px; }
+
+    /* ── Reveal animation ─────────────────────── */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+    .js .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── Responsive ──────────────────────────── */
+    @media (max-width: 1080px) {
+      .desktop-nav { gap: 18px; }
+      .nav-links { gap: 20px; }
+      .nav-phone span { display: none; }
+      .hero-grid { gap: 42px; }
+      .hero-float-card { left: -18px; }
+      .audience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .audience-card { min-height: 260px; }
+      .faq-grid { gap: 42px; }
+      .channel-grid { grid-template-columns: 1fr; max-width: 760px; }
+    }
+
+    @media (max-width: 900px) {
+      :root { --header-h: 68px; }
+      body { font-size: 17px; }
+      .container { width: min(100% - 36px, var(--container)); }
+      .section { padding: 82px 0; }
+      .nav-links { display: none; }
+      .desktop-nav { gap: 12px; }
+      .hero { padding: 52px 0 76px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 42px; }
+      .hero-copy { max-width: 680px; }
+      .hero h1 { font-size: clamp(2.35rem, 6.4vw, 3.4rem); }
+      .hero-photo { height: 520px; border-radius: 26px; }
+      .hero-float-card {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        width: auto;
+        margin: -58px 18px 0;
+      }
+      .quick-grid { grid-template-columns: 1fr; }
+      .quick-item { min-height: 82px; padding: 16px 4px; }
+      .quick-item + .quick-item { border-top: 1px solid var(--line); border-left: 0; }
+      .guide-grid { grid-template-columns: 1fr; }
+      .guide-photo { height: 370px; }
+      .faq-grid { grid-template-columns: 1fr; gap: 34px; }
+      .faq-aside { position: static; }
+      .channel-grid { grid-template-columns: 1fr; }
+      .closing-inner { align-items: flex-start; flex-direction: column; }
+      .footer-main { grid-template-columns: 1fr; gap: 36px; }
+    }
+
+    @media (max-width: 700px) {
+      body { padding-bottom: 76px; }
+      .mobile-cta { display: flex; }
+      .header-cta { display: none; }
+      .site-header { height: 64px; }
+      :root { --header-h: 64px; }
+      .brand-mark { width: 38px; height: 38px; border-radius: 12px; }
+      .brand-mark svg { width: 25px; height: 25px; }
+      .brand-text strong { font-size: 1rem; }
+      .brand-text span { font-size: 0.65rem; }
+      .nav-phone {
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        margin-right: -4px;
+        background: var(--sage-pale);
+        border-radius: 50%;
+      }
+      .section { padding: 70px 0; }
+      .section-head { margin-bottom: 34px; }
+      h2 { font-size: 1.9rem; }
+      .section-lead { font-size: 1rem; }
+      .hero { padding: 37px 0 66px; }
+      .hero::after { display: none; }
+      .hero h1 { font-size: clamp(2rem, 8.6vw, 2.8rem); line-height: 1.24; }
+      .hero h1 em::after { height: 12px; bottom: 2px; }
+      .hero-lead { font-size: 1.02rem; }
+      .hero-badge { align-items: flex-start; padding: 11px; }
+      .hero-badge strong { padding: 7px 10px; font-size: 0.88rem; }
+      .hero-badge span { font-size: 0.95rem; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; }
+      .hero-points { gap: 8px 16px; font-size: 0.95rem; }
+      .hero-photo { height: 430px; border-radius: 22px; }
+      .hero-float-card { margin: -48px 12px 0; padding: 20px 18px; border-radius: 18px; }
+      .quick-item { padding-inline: 2px; }
+      .audience-grid { grid-template-columns: 1fr; gap: 14px; }
+      .audience-card { min-height: 0; padding: 25px 22px 24px; }
+      .audience-icon { margin-bottom: 18px; }
+      .process-grid { grid-template-columns: 1fr; gap: 0; }
+      .process-grid::before {
+        top: 34px;
+        bottom: 36px;
+        left: 33px;
+        width: 1px;
+        height: auto;
+        right: auto;
+      }
+      .process-step {
+        display: grid;
+        grid-template-columns: 68px 1fr;
+        column-gap: 16px;
+        padding: 0 0 30px;
+      }
+      .step-number { width: 68px; height: 68px; margin: 0; border-width: 6px; }
+      .process-step:last-child { padding-bottom: 0; }
+      .process-step h3 { margin-top: 9px; }
+      .process-step p { grid-column: 2; margin-top: -5px; }
+      .guide-cards { grid-template-columns: 1fr; }
+      .guide-card { padding: 22px 20px; }
+      .guide-card p { font-size: 1rem; }
+      .guide-photo figcaption { font-size: 1rem; }
+      .guide-photo { height: 310px; }
+      .faq-item summary { min-height: 64px; padding: 16px 17px; font-size: 0.99rem; }
+      .faq-answer { padding: 0 17px 19px; font-size: 1rem; }
+      .channel-card { padding: 20px 18px; }
+      .channel-info span { font-size: 0.95rem; }
+      .quick-item > div span { font-size: 0.95rem; }
+      .audience-card p, .process-step p { font-size: 1rem; }
+      .footer-info-group p, .footer-info-group li { font-size: 0.95rem; }
+      .closing { margin-top: 54px; padding: 30px 23px; border-radius: 22px; }
+      .closing-actions { width: 100%; flex-direction: column; }
+      .closing-actions .btn { width: 100%; }
+      .site-footer { margin-top: 0; }
+      .footer-main { padding: 44px 0 34px; }
+      .footer-info { grid-template-columns: 1fr; gap: 20px; }
+      .footer-bottom { align-items: flex-start; flex-direction: column; gap: 8px; padding-bottom: 24px; }
+    }
+
+    @media (max-width: 390px) {
+      .container { width: min(100% - 28px, var(--container)); }
+      .brand-text span { letter-spacing: -0.04em; }
+      .hero h1 { font-size: 1.96rem; }
+      .hero-points { flex-direction: column; }
+      .mobile-cta .cta-call { flex-basis: 32%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+
+    @media print {
+      .site-header, .mobile-cta, .closing { display: none !important; }
+      body { padding-bottom: 0; background: #fff; }
+      .section { padding: 36px 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="바른움직임 방문운동센터 홈으로">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M5.5 19.5c5.7-.3 9.6-3.7 12.4-10.6 5.2 2.7 8.7 6.5 8.7 11.3 0 4.7-3.4 7.6-8.1 7.6-5.3 0-9.7-2.9-13-8.3Z" fill="currentColor"/>
+            <path d="M10.4 21.7c3.6-4.4 7.6-7.2 12.3-8.5" stroke="#FAF8F3" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>바른움직임</strong>
+          <span>방문재활운동센터</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="주요 메뉴">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#for-whom">이런 분께</a></li>
+          <li><a class="nav-link" href="#process">진행 과정</a></li>
+          <li><a class="nav-link" href="#guide">이용 안내</a></li>
+          <li><a class="nav-link" href="#faq">자주 묻는 질문</a></li>
+        </ul>
+        <a class="nav-phone" href="tel:010-9072-5708" aria-label="전화 상담 010-9072-5708">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7.2 3.8 9.4 7a1.8 1.8 0 0 1-.1 2.4l-1.2 1.1c.5 1.8 2.9 4.2 4.7 4.7l1.1-1.2a1.8 1.8 0 0 1 2.4-.1l3.2 2.2c.8.5 1 1.6.4 2.4l-1 1.3c-.8 1-2.2 1.4-3.5.9-5.9-2.1-9.8-6-11.9-11.9-.5-1.3-.1-2.7.9-3.5l1.3-1c.8-.6 1.9-.4 2.4.4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          </svg>
+          <span>010-9072-5708</span>
+        </a>
+        <a class="btn btn-primary btn-small header-cta" href="https://167-179-65-184.sslip.io" target="_blank" rel="noopener noreferrer">상담하기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">집에서 이어가는 1:1 방문 운동</p>
+          <h1 id="hero-title"><span class="h1-first">움직임이 필요한 순간,</span><br><em>우리 집에서</em> 함께합니다.</h1>
+          <p class="hero-lead">일상에서 필요한 움직임을 살펴보고, 집 안에서 할 수 있는 맞춤 운동으로 회복의 흐름을 이어갑니다.</p>
+
+          <div class="hero-badge">
+            <strong>첫 평가 30분 무료</strong>
+            <span>집으로 직접 방문해 현재 움직임과<br>생활 공간을 확인합니다.</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://167-179-65-184.sslip.io" target="_blank" rel="noopener noreferrer">
+              무료 첫 평가 신청
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-outline btn-lg" href="tel:010-9072-5708">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7.2 3.8 9.4 7a1.8 1.8 0 0 1-.1 2.4l-1.2 1.1c.5 1.8 2.9 4.2 4.7 4.7l1.1-1.2a1.8 1.8 0 0 1 2.4-.1l3.2 2.2c.8.5 1 1.6.4 2.4l-1 1.3c-.8 1-2.2 1.4-3.5.9-5.9-2.1-9.8-6-11.9-11.9-.5-1.3-.1-2.7.9-3.5l1.3-1c.8-.6 1.9-.4 2.4.4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+              전화 상담 010-9072-5708
+            </a>
+          </div>
+
+          <ul class="hero-points" aria-label="핵심 안내">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              집으로 직접 방문
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              1:1 맞춤 운동
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              상담 09:00~20:00
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-photo">
+            <img src="./assets/hero-visit.png" alt="집 안에서 방문 운동 지도자와 어르신이 함께 서서 자세와 움직임을 확인하는 모습" width="895" height="1120" fetchpriority="high">
+          </figure>
+          <aside class="hero-float-card" aria-label="첫 방문에서 확인하는 세 가지">
+            <div class="float-title">
+              <span aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.2 4.2L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              첫 방문에서 확인합니다
+            </div>
+            <ol>
+              <li>집에서 운동 가능한지 확인</li>
+              <li>현재 움직임 상태 확인</li>
+              <li>보호자 도움 요령 안내</li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick strip -->
+    <div class="quick-strip" aria-label="서비스 요약">
+      <div class="container quick-grid">
+        <div class="quick-item">
+          <span class="quick-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-3.1 7-10V5.8L12 3 5 5.8V11c0 6.9 7 10 7 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <div><strong>첫 평가 30분 무료</strong><span>집으로 직접 찾아가 확인합니다</span></div>
+        </div>
+        <div class="quick-item">
+          <span class="quick-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 11.5 12 5l8 6.5M6.5 10.5V19h11v-8.5M10 19v-5h4v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <div><strong>우리 집에서 1:1 방문 운동</strong><span>생활 공간에 맞춰 운동을 구성합니다</span></div>
+        </div>
+        <div class="quick-item">
+          <span class="quick-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <div><strong>운영 시간 09:00 ~ 20:00</strong><span>상담 전화 010-9072-5708</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Audience -->
+    <section class="section audience" id="for-whom" aria-labelledby="audience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">For Whom</p>
+          <h2 id="audience-title">이런 분께 권해드립니다</h2>
+          <p class="section-lead">현재의 움직임과 생활 환경을 먼저 살펴보고,<br>집에서 이어갈 수 있는 필요한 운동을 함께 찾아갑니다.</p>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card reveal">
+            <span class="audience-num" aria-hidden="true">01</span>
+            <div class="audience-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M16 4.5v5M16 22.5v5M4.5 16h5M22.5 16h5M8 8l3.5 3.5M20.5 20.5 24 24M24 8l-3.5 3.5M11.5 20.5 8 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <circle cx="16" cy="16" r="3.2" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </div>
+            <h3>신경계 재활</h3>
+            <p>신경계 질환 이후 균형·보행·일상 움직임을 집에서 꾸준히 이어가고 싶은 분</p>
+          </article>
+
+          <article class="audience-card reveal">
+            <span class="audience-num" aria-hidden="true">02</span>
+            <div class="audience-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M16 27s-9-5.2-9-13a5.5 5.5 0 0 1 9-4 5.5 5.5 0 0 1 9 4c0 7.8-9 13-9 13Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M11.5 16.5h3l1.5-3 2.5 6 1.5-3h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>수술 후 회복</h3>
+            <p>수술 후 일상으로 돌아가는 과정에서 무리 없이 움직임을 다시 시작하고 싶은 분</p>
+          </article>
+
+          <article class="audience-card reveal">
+            <span class="audience-num" aria-hidden="true">03</span>
+            <div class="audience-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="7.5" r="3" stroke="currentColor" stroke-width="1.7"/>
+                <path d="m16 11-3.5 8 4 3.5V27M16 11l4.5 4 4 1M12.5 19l-4 3M16 15.5l4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>낙상 예방·근력 강화</h3>
+            <p>걸음과 균형에 자신감을 더하고, 집 안팎에서 안전하게 움직이고 싶은 분</p>
+          </article>
+
+          <article class="audience-card reveal">
+            <span class="audience-num" aria-hidden="true">04</span>
+            <div class="audience-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.7"/>
+                <circle cx="22" cy="11" r="2.5" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M6 25v-2c0-3.5 2.7-6 6-6s6 2.5 6 6v2M18.5 17.2c.9-.5 2-.8 3.2-.8 2.7 0 4.8 2 4.8 4.8V24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>보호자 케어 가이드</h3>
+            <p>집에서 보호자가 어떻게 도와주면 좋을지 함께 확인하고 싶은 분</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How It Works</p>
+          <h2 id="process-title">방문재활 진행 과정</h2>
+          <p class="section-lead">평가부터 운동일지까지, 현재 상태에 맞춰 차근차근 함께합니다.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step reveal">
+            <div class="step-number" aria-hidden="true">01</div>
+            <h3>30분 무료 첫 방문 평가</h3>
+            <p>집에서 운동 가능한지, 현재 움직임과 생활 공간은 어떤지 직접 확인합니다.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="step-number" aria-hidden="true">02</div>
+            <h3>맞춤 운동 계획</h3>
+            <p>평가 결과를 바탕으로 목표와 집 안 환경에 맞는 운동 계획을 세웁니다.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="step-number" aria-hidden="true">03</div>
+            <h3>1:1 방문 운동</h3>
+            <p>집으로 직접 방문해 몸에 맞춰 동작을 안내하고 함께 움직입니다.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="step-number" aria-hidden="true">04</div>
+            <h3>월별 운동일지 및 회복 공유</h3>
+            <p>운동 내용과 변화를 운동일지에 기록하고, 회복 과정을 함께 살펴봅니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guide -->
+    <section class="section guide" id="guide" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Service Guide</p>
+          <h2 id="guide-title">이용 안내</h2>
+          <p class="section-lead">방문 지역과 운영 시간, 프로그램을 확인해 보세요.</p>
+        </div>
+
+        <div class="guide-grid">
+          <div class="guide-cards">
+            <article class="guide-card reveal">
+              <div class="guide-card-top">
+                <span class="guide-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s6.5-5.3 6.5-11a6.5 6.5 0 1 0-13 0C5.5 15.7 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.7"/></svg>
+                </span>
+                <h3>방문 지역</h3>
+              </div>
+              <strong>용인 수지구 · 동탄1·2신도시<br>서울 강남</strong>
+              <p>우리 집에서 이어가는 방문 운동</p>
+            </article>
+
+            <article class="guide-card reveal">
+              <div class="guide-card-top">
+                <span class="guide-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <h3>운영 시간</h3>
+              </div>
+              <strong>09:00 ~ 20:00</strong>
+              <p>상담 시간에도 편하게 전화 주세요</p>
+            </article>
+
+            <article class="guide-card reveal">
+              <div class="guide-card-top">
+                <span class="guide-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M6 5.5h12a1.5 1.5 0 0 1 1.5 1.5v11A1.5 1.5 0 0 1 18 19.5H6A1.5 1.5 0 0 1 4.5 18V7A1.5 1.5 0 0 1 6 5.5Z" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 10h7M8.5 14h4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+                <h3>프로그램</h3>
+              </div>
+              <strong>30분·60분 맞춤 구성</strong>
+              <p>월말 합산 후불 정산 가능</p>
+            </article>
+
+            <article class="guide-card reveal">
+              <div class="guide-card-top">
+                <span class="guide-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-3.1 7-10V5.8L12 3 5 5.8V11c0 6.9 7 10 7 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <h3>첫 평가</h3>
+              </div>
+              <strong>30분 무료</strong>
+              <p>집으로 직접 방문해 확인합니다</p>
+            </article>
+          </div>
+
+          <figure class="guide-photo reveal">
+            <img src="./assets/step-exercise.png" alt="집 안의 낮은 나무 발판에 한 발을 올리고 계단 오르기 동작을 연습하는 모습" width="895" height="1120" decoding="async">
+            <figcaption>집 안의 공간과 도구를 활용해<br>일상에 필요한 움직임을 연습합니다.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-aside reveal">
+          <div class="section-head">
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">자주 묻는 질문</h2>
+            <p class="section-lead">궁금한 점이 있다면 전화로 편하게 문의해 주세요.</p>
+          </div>
+          <a class="faq-call" href="tel:010-9072-5708">
+            <span class="faq-call-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M7.2 3.8 9.4 7a1.8 1.8 0 0 1-.1 2.4l-1.2 1.1c.5 1.8 2.9 4.2 4.7 4.7l1.1-1.2a1.8 1.8 0 0 1 2.4-.1l3.2 2.2c.8.5 1 1.6.4 2.4l-1 1.3c-.8 1-2.2 1.4-3.5.9-5.9-2.1-9.8-6-11.9-11.9-.5-1.3-.1-2.7.9-3.5l1.3-1c.8-.6 1.9-.4 2.4.4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <div>
+              <span>상담 전화</span>
+              <strong>010-9072-5708</strong>
+            </div>
+          </a>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>첫 평가는 정말 무료인가요?</summary>
+            <div class="faq-answer">
+              <p>네. 첫 방문 평가는 <strong>30분 무료</strong>로 진행합니다. 집에서 운동 가능한지, 현재 움직임은 어떤지 확인하고, 보호자께서 알아두시면 좋은 도움 요령도 안내해 드립니다.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>운동 기구가 꼭 필요한가요?</summary>
+            <div class="faq-answer">
+              <p>기구를 반드시 갖추셔야 하는 것은 아닙니다. 집 안의 의자·벽 등 생활 공간을 활용해 할 수 있는 운동을 먼저 살펴보고, 필요한 도구가 있다면 첫 평가 때 함께 안내해 드립니다.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>보호자도 함께 있어야 하나요?</summary>
+            <div class="faq-answer">
+              <p>꼭 동석하셔야 하는 것은 아닙니다. 다만 보호자께서 함께 계시면 집에서 이어가는 운동과 안전한 도움 방법을 그 자리에서 함께 확인하실 수 있습니다.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>결제 방식은 어떻게 되나요?</summary>
+            <div class="faq-answer">
+              <p>한 달 동안 방문한 횟수를 월말에 합산해 다음 달 초에 안내드리고, <strong>계좌이체 또는 카드결제</strong>로 정산합니다. 첫 평가 30분은 무료입니다.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Channels -->
+    <section class="section channels" id="channels" aria-labelledby="channels-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Official Channels</p>
+          <h2 id="channels-title">공식 채널에서 더 둘러보기</h2>
+          <p class="section-lead">집에서 할 수 있는 움직임 안내와 센터 소식을 만나보세요.</p>
+        </div>
+
+        <div class="channel-grid">
+          <a class="channel-card reveal" href="https://blog.naver.com/hansu7989" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그로 이동 새 창 열림">
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M7 9h3.2l3.6 6h3.2M7 15h3.2M13.8 9H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="channel-info">
+              <strong>네이버 블로그</strong>
+              <span>blog.naver.com/hansu7989</span>
+            </span>
+            <span class="channel-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+
+          <a class="channel-card reveal" href="https://www.instagram.com/barun_movement/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램으로 이동 새 창 열림">
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg>
+            </span>
+            <span class="channel-info">
+              <strong>인스타그램</strong>
+              <span>@barun_movement</span>
+            </span>
+            <span class="channel-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+
+          <a class="channel-card reveal" href="https://www.threads.com/@barun_movement" target="_blank" rel="noopener noreferrer" aria-label="스레드로 이동 새 창 열림">
+            <span class="channel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M17.8 10.8c-.3-3-2.5-4.8-5.7-4.8-3.2 0-5.4 1.9-5.4 4.2 0 2.1 1.6 3.5 4.2 3.7 2.4.2 4.1-.4 4.4-1.8.2-1.1-.4-2.1-2.2-2.7-1.6-.5-3.6-.4-5.7.5M14.8 15.2c-.5 1.7-2.2 2.8-4.4 2.8-2.9 0-5.2-1.8-5.6-4.8-.3-2.6.4-5 2-6.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="4.5" y="17" font-size="10" font-weight="800" fill="currentColor" font-family="sans-serif">@</text></svg>
+            </span>
+            <span class="channel-info">
+              <strong>스레드</strong>
+              <span>@barun_movement</span>
+            </span>
+            <span class="channel-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="closing reveal">
+          <div class="closing-inner">
+            <div>
+              <h2>첫 방문, 30분 무료로 확인해 보세요.</h2>
+              <p>집에서 운동 가능한지, 현재 움직임은 어떤지 함께 살펴봅니다.</p>
+            </div>
+            <div class="closing-actions">
+              <a class="btn btn-primary" href="https://167-179-65-184.sslip.io" target="_blank" rel="noopener noreferrer">무료 첫 평가 신청</a>
+              <a class="btn btn-outline" href="tel:010-9072-5708">010-9072-5708 전화</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="맨 위로">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M5.5 19.5c5.7-.3 9.6-3.7 12.4-10.6 5.2 2.7 8.7 6.5 8.7 11.3 0 4.7-3.4 7.6-8.1 7.6-5.3 0-9.7-2.9-13-8.3Z" fill="currentColor"/>
+                <path d="M10.4 21.7c3.6-4.4 7.6-7.2 12.3-8.5" stroke="#FAF8F3" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>바른움직임</strong>
+              <span>방문재활운동센터</span>
+            </span>
+          </a>
+          <p class="footer-desc">일상에서 필요한 움직임을 살펴보고, 집 안에서 이어갈 수 있는 1:1 맞춤 운동을 함께합니다.</p>
+        </div>
+
+        <address class="footer-info">
+          <div class="footer-info-group">
+            <h3>사업자 정보</h3>
+            <p>상호 : 바른움직임 방문운동센터<br>(바른움직임방문재활운동센터)</p>
+            <p>대표 : 김한수</p>
+            <p>사업자등록번호 : 431-72-00614</p>
+          </div>
+          <div class="footer-info-group">
+            <h3>오시는 길 · 연락처</h3>
+            <p>경기도 화성시 동탄구 동탄대로24길 199,<br>482동 704호(영천동)</p>
+            <p>상담 전화 : <a href="tel:010-9072-5708">010-9072-5708</a></p>
+            <p>운영 시간 : 09:00 ~ 20:00</p>
+          </div>
+        </address>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-note">본 서비스는 의료법상 의료행위가 아닌 운동 지도·헬스케어 서비스입니다.</p>
+        <p>© <span id="year">2026</span> 바른움직임 방문운동센터. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile fixed CTA -->
+  <nav class="mobile-cta" aria-label="빠른 상담">
+    <a class="cta-call" href="tel:010-9072-5708">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M7.2 3.8 9.4 7a1.8 1.8 0 0 1-.1 2.4l-1.2 1.1c.5 1.8 2.9 4.2 4.7 4.7l1.1-1.2a1.8 1.8 0 0 1 2.4-.1l3.2 2.2c.8.5 1 1.6.4 2.4l-1 1.3c-.8 1-2.2 1.4-3.5.9-5.9-2.1-9.8-6-11.9-11.9-.5-1.3-.1-2.7.9-3.5l1.3-1c.8-.6 1.9-.4 2.4.4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      </svg>
+      전화 상담
+    </a>
+    <a class="cta-apply" href="https://167-179-65-184.sslip.io" target="_blank" rel="noopener noreferrer">
+      첫 평가 30분 무료 신청
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      'use strict';
+
+      document.documentElement.classList.add('js');
+
+      var header = document.querySelector('.site-header');
+      function updateHeader() {
+        if (window.scrollY > 12) header.classList.add('scrolled');
+        else header.classList.remove('scrolled');
+      }
+      updateHeader();
+      window.addEventListener('scroll', updateHeader, { passive: true });
+
+      // FAQ: 한 번에 하나만 열리도록 정리
+      var faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        item.addEventListener('toggle', function () {
+          if (!item.open) return;
+          faqItems.forEach(function (other) {
+            if (other !== item) other.open = false;
+          });
+        });
+      });
+
+      // 스크롤 시 부드러운 등장
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var revealItems = document.querySelectorAll('.reveal');
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealItems.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealItems.forEach(function (el) { observer.observe(el); });
+      }
+
+      var year = document.getElementById('year');
+      if (year) year.textContent = String(new Date().getFullYear());
+    }());
+  </script>
+</body>
+</html>
